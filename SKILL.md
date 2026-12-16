@@ -1,14 +1,9 @@
 ---
 name: switch-game-porting
-description: >-
-  Auxilia no planejamento, arquitetura, build e otimização de ports comunitários
-  de jogos de Xbox 360 e PC para Nintendo Switch (Switch 1 / Horizon OS). Use
-  esta skill ao avaliar a viabilidade de um port, escolher entre recompilação
-  estática (ReXGlue, XenonRecomp, XenosRecomp, reNut-NX), source ports,
-  engenharia reversa ou camadas de tradução (Wine-NX, Switchdeck), configurar
-  toolchains (devkitPro, devkitA64, libnx, deko3d, uam), traduzir código
-  PowerPC/x86 e shaders Xenos/DirectX para ARM64/Maxwell, ou diagnosticar
-  gargalos de CPU, GPU, RAM e microSD na Nintendo Switch.
+description: "Auxilia no planejamento, arquitetura, build e otimização de ports comunitários de jogos de Xbox 360 e PC para Nintendo Switch (Switch 1 / Horizon OS). Use esta skill ao avaliar a viabilidade de um port, escolher entre recompilação estática (ReXGlue, XenonRecomp, XenosRecomp, reNut-NX), source ports, engenharia reversa ou camadas de tradução (Wine-NX, Switchdeck), configurar toolchains (devkitPro, devkitA64, libnx, deko3d, uam), traduzir código PowerPC/x86 e shaders Xenos/DirectX para ARM64/Maxwell, ou diagnosticar gargalos de CPU, GPU, RAM e microSD na Nintendo Switch."
+category: game-dev
+tags: [nintendo-switch, xbox-360, pc-porting, static-recompilation, rexglue, xenonrecomp, xenosrecomp, renut-nx, deko3d, devkitpro, devkita64, libnx, uam, wine-nx, switchdeck, arm64, homebrew]
+source: custom
 ---
 
 # Nintendo Switch Game Porting (Xbox 360 & PC)
